@@ -22,6 +22,8 @@
 - Lockscreen: [betterlockscreen](https://github.com/pavanjadhaw/betterlockscreen)
 - [deadd-notification-center](https://github.com/phuhl/linux_notification_center)
 
+# Installing
+
 On Arch, you can install these packages AND dotfiles very quickly. Assuming this repository was stored at `~/.dotfiles` (the README being at `~/.dotfiles/README.md`), simply run:
 
 ```
