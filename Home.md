@@ -1,7 +1,7 @@
 # Screenshots (details below)
 
-![Preview 1](screenshots/koishi-theme-prev0000.png)
-![Preview 2](screenshots/koishi-theme-prev0001.png)
+![Preview 1](https://raw.githubusercontent.com/mrniceguy127/dotfiles/master/screenshots/koishi-theme-prev0000.png)
+![Preview 2](https://github.com/mrniceguy127/dotfiles/blob/master/screenshots/koishi-theme-prev0001.png)
 
 # Details
 
