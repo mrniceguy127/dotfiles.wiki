@@ -1,0 +1,34 @@
+# Screenshots (details below)
+
+
+
+# Details
+
+- OS: Arch Linux
+- WM: [i3-gaps](https://github.com/Airblader/i3)
+- Shell: [zsh](https://wiki.archlinux.org/index.php/zsh)
+- Theme: [Flat-Remix-GTK-Dark](https://drasite.com/flat-remix-gtk)
+- Icons: [Tela-black-dark](https://github.com/vinceliuice/Tela-icon-theme)
+- Terminal: [urxvt](https://wiki.archlinux.org/index.php/Rxvt-unicode)
+- Terminal Font: [Hack](https://github.com/source-foundry/Hack)
+- Bar: [Polybar](https://github.com/polybar/polybar) (custom theme).
+- Compositor: [tryone144's compton fork](https://github.com/tryone144/compton)
+
+## Additional Software
+
+- File Manager: [Nautilus](https://github.com/GNOME/nautilus) AND [ranger](https://github.com/ranger/ranger)
+- Editor: [Neovim](https://neovim.io/).
+- App Launcher: [Rofi](https://github.com/davatorium/rofi) (edited theme using [onedark](https://github.com/davatorium/rofi-themes/blob/master/User%20Themes/onedark.rasi) as a base).
+- Lockscreen: [betterlockscreen](https://github.com/pavanjadhaw/betterlockscreen)
+- [deadd-notification-center](https://github.com/phuhl/linux_notification_center)
+
+On Arch, you can install these packages AND dotfiles very quickly. Assuming this repository was stored at `~/.dotfiles` (the README being at `~/.dotfiles/README.md`), simply run:
+
+```
+sudo pacman -S $(cat ~/.dotfiles/pkgs/com-pkg-list)
+yay -S $(cat ~/.dotfiles/pkgs/aur-pkg-list)
+~/.dotfiles/dotfile-utils/restdots
+~/.dotfiles/dotfile-utils/extsetup
+```
+
+Obviously the second line depends on your AUR helper if you use one. Your previous dotfiles will be backed up into `~/.dotfiles/restbak/`, so make sure to move that folder since running this command again will overwrite that backup.
