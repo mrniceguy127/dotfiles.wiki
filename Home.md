@@ -1,6 +1,7 @@
 # Screenshots (details below)
 
-
+![Preview 1](screenshots/koishi-theme-prev0000.png)
+![Preview 2](screenshots/koishi-theme-prev0001.png)
 
 # Details
 
