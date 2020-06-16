@@ -17,7 +17,7 @@
 ## Additional Software
 
 - File Manager: [Nautilus](https://github.com/GNOME/nautilus) AND [ranger](https://github.com/ranger/ranger)
-- Editor: [Neovim](https://neovim.io/).
+- Editor: [Neovim](https://neovim.io/)
 - App Launcher: [Rofi](https://github.com/davatorium/rofi) (edited theme using [onedark](https://github.com/davatorium/rofi-themes/blob/master/User%20Themes/onedark.rasi) as a base).
 - Lockscreen: [betterlockscreen](https://github.com/pavanjadhaw/betterlockscreen)
 - [deadd-notification-center](https://github.com/phuhl/linux_notification_center)
