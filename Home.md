@@ -33,4 +33,6 @@ yay -S $(cat ~/.dotfiles/pkgs/aur-pkg-list)
 ~/.dotfiles/dotfile-utils/extsetup
 ```
 
+**THE THEME AND ICON THEME ARE _NOT_ INCLUDED IN THE PACKAGE LISTS**
+
 Obviously the second line depends on your AUR helper if you use one. Your previous dotfiles will be backed up into `~/.dotfiles/restbak/`, so make sure to move that folder since running this command again will overwrite that backup.
