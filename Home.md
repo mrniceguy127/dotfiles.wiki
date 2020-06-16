@@ -33,8 +33,8 @@ yay -S $(cat ~/.dotfiles/pkgs/aur-pkg-list)
 ~/.dotfiles/dotfile-utils/extsetup
 ```
 
-Notes:
+Obviously the second line depends on your AUR helper if you use one. Your previous dotfiles will be backed up into `~/.dotfiles/restbak/`, so make sure to move that folder since running this command again will overwrite that backup.
+
+Important Notes:
 - The theme and icon theme are **_NOT_** included in the package lists.
 - Vim is installed instead of Neovim. If you want to use Neovim, just set it up with the same .vimrc.
-
-Obviously the second line depends on your AUR helper if you use one. Your previous dotfiles will be backed up into `~/.dotfiles/restbak/`, so make sure to move that folder since running this command again will overwrite that backup.
