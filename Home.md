@@ -36,7 +36,7 @@ yay -S $(cat ~/.dotfiles/pkgs/aur-pkg-list)
 ~/.dotfiles/dotfile-utils/extsetup
 ```
 
-Obviously the second line depends on your AUR helper if you use one. Your previous dotfiles will be backed up into `~/.dotfiles/restbak/`, so make sure to move that folder since running this command again will overwrite that backup.
+Obviously the second line depends on your AUR helper if you use one. Your previous dotfiles will be backed up into `~/.dotfiles/restbak/`, so make sure to move that folder since running this command again will **overwrite** that backup.
 
 Important Notes:
 
