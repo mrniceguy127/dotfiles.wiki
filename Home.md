@@ -12,7 +12,7 @@
 - Theme: [Flat-Remix-GTK-Dark](https://drasite.com/flat-remix-gtk)
 - Icons: [Tela-black-dark](https://github.com/vinceliuice/Tela-icon-theme)
 - Terminal: [urxvt](https://wiki.archlinux.org/index.php/Rxvt-unicode)
-- Terminal Font: [Hack](https://github.com/source-foundry/Hack)
+- Terminal Font: [Hack (Nerd Fonts)](https://aur.archlinux.org/packages/nerd-fonts-hack/)
 - Bar: [Polybar](https://github.com/polybar/polybar) (custom theme).
 - Compositor: [tryone144's compton fork](https://github.com/tryone144/compton)
 - File Manager: [Nautilus](https://github.com/GNOME/nautilus) AND [ranger](https://github.com/ranger/ranger)
