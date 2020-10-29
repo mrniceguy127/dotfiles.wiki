@@ -14,7 +14,7 @@
 - Terminal: [urxvt](https://wiki.archlinux.org/index.php/Rxvt-unicode)
 - Terminal Font: [Hack (Nerd Fonts)](https://aur.archlinux.org/packages/nerd-fonts-hack/)
 - Bar: [Polybar](https://github.com/polybar/polybar) (custom theme).
-- Compositor: [tryone144's compton fork](https://github.com/tryone144/compton)
+- Compositor: [picom-ibhagwan](https://github.com/ibhagwan/picom)
 - File Manager: [Nautilus](https://github.com/GNOME/nautilus) AND [ranger](https://github.com/ranger/ranger)
 - Editor: [Neovim](https://neovim.io/)
 - Vim Theme: [Odyssey](https://github.com/ludokng/vim-odyssey)
