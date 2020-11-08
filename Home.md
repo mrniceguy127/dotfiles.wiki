@@ -13,6 +13,7 @@
 - Editor: [Neovim](https://neovim.io/)
 - Vim Theme: [Odyssey](https://github.com/ludokng/vim-odyssey)
 - App Launcher: [Rofi](https://github.com/davatorium/rofi) (edited theme using [onedark](https://github.com/davatorium/rofi-themes/blob/master/User%20Themes/onedark.rasi) as a base).
+- Rofi Icon Theme: [Papirus](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme)
 
 ## Additional Software
 
