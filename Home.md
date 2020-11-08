@@ -1,9 +1,3 @@
-# Screenshots (details below)
-
-![Preview 1](https://raw.githubusercontent.com/mrniceguy127/dotfiles/master/screenshots/koishi-theme-prev0000.png)
-![Preview 2](https://raw.githubusercontent.com/mrniceguy127/dotfiles/master/screenshots/koishi-theme-prev0002.png)
-![Preview 3](https://raw.githubusercontent.com/mrniceguy127/dotfiles/master/screenshots/koishi-theme-prev0001.png)
-
 # Details
 
 - OS: Arch Linux
