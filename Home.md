@@ -35,5 +35,4 @@ Obviously the second line depends on your AUR helper if you use one. Your previo
 Important Notes:
 
 - The theme and icon theme are **_NOT_** included in the package lists.
-- Vim is installed instead of Neovim. If you want to use Neovim, just set it up with the same .vimrc.
 - .vimrc does not assume any plugins or plugin managers are installed. Edit/create ~/.scripts/env/env.vimplugs to configure plugins.
