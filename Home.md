@@ -7,6 +7,7 @@
 - Icons: [Tela-black-dark](https://github.com/vinceliuice/Tela-icon-theme)
 - Terminal: [Alacritty](https://github.com/alacritty/alacritty)
 - Terminal Font: [Hack (Nerd Fonts)](https://aur.archlinux.org/packages/nerd-fonts-hack/)
+- Terminal/Polybar theme: Automatically set using (pywal)[https://github.com/dylanaraps/pywal]. Theme changes automatically with wallpaper when using my wallpaper scripts (which should always be used).
 - Bar: [Polybar](https://github.com/polybar/polybar) (custom theme).
 - Compositor: [picom-ibhagwan](https://github.com/ibhagwan/picom)
 - File Manager: [Nautilus](https://github.com/GNOME/nautilus) AND [ranger](https://github.com/ranger/ranger)
