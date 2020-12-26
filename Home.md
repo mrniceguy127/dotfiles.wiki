@@ -5,15 +5,13 @@
 - Shell: [zsh](https://wiki.archlinux.org/index.php/zsh)
 - Theme: [Flat-Remix-GTK-Dark](https://drasite.com/flat-remix-gtk)
 - Icons: [Tela-black-dark](https://github.com/vinceliuice/Tela-icon-theme)
-- Terminal: [urxvt](https://wiki.archlinux.org/index.php/Rxvt-unicode)
+- Terminal: [Alacritty](https://github.com/alacritty/alacritty)
 - Terminal Font: [Hack (Nerd Fonts)](https://aur.archlinux.org/packages/nerd-fonts-hack/)
 - Bar: [Polybar](https://github.com/polybar/polybar) (custom theme).
 - Compositor: [picom-ibhagwan](https://github.com/ibhagwan/picom)
 - File Manager: [Nautilus](https://github.com/GNOME/nautilus) AND [ranger](https://github.com/ranger/ranger)
 - Editor: [Neovim](https://neovim.io/)
-- Vim Theme: [Odyssey](https://github.com/ludokng/vim-odyssey)
 - App Launcher: [Rofi](https://github.com/davatorium/rofi) (edited theme using [onedark](https://github.com/davatorium/rofi-themes/blob/master/User%20Themes/onedark.rasi) as a base).
-- Rofi Icon Theme: [Tela-black-dark](https://github.com/vinceliuice/Tela-icon-theme)
 
 ## Additional Software
 
@@ -35,6 +33,6 @@ Obviously the second line depends on your AUR helper if you use one. Your previo
 
 Important Notes:
 
-- The theme, icon theme, and vim theme are **_NOT_** included in the package lists.
+- The theme and icon theme are **_NOT_** included in the package lists.
 - Vim is installed instead of Neovim. If you want to use Neovim, just set it up with the same .vimrc.
 - .vimrc does not assume any plugins or plugin managers are installed. Edit/create ~/.scripts/env/env.vimplugs to configure plugins.
