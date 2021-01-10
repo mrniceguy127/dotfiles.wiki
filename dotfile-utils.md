@@ -1,3 +1,5 @@
+**NOTE: This page is mostly for myself, unless you're interested**
+
 # dotfile-utils
 
 If you plan on using these scripts, it is assumed by default that this repo is stored in `$HOME/.dotfiles` (so that README.md is located at `$HOME/.dotfiles/README.md`).
