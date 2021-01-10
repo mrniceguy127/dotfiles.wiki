@@ -21,7 +21,9 @@
 
 # Installing
 
-Just run `git clone https://github.com/mrniceguy127/dotfiles.git ~/.dotfiles && ~/.dotfiles/dotfile-utils/fullinst`
+Just run
+
+`git clone https://github.com/mrniceguy127/dotfiles.git ~/.dotfiles && ~/.dotfiles/dotfile-utils/fullinst`
 
 Any previous dotfiles that will be overwritten will be backed up into `~/.dotfiles/restbak/`, so make sure to move that directory since running this command again will **overwrite** that backup.
 
