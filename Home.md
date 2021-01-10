@@ -2,7 +2,7 @@
 
 - OS: Arch Linux
 - WM: [i3-gaps](https://github.com/Airblader/i3)
-- Shell: [zsh](https://wiki.archlinux.org/index.php/zsh)
+- Shell: [zsh](https://wiki.archlinux.org/index.php/zsh) w/ [oh-my-zsh](https://github.com/ohmyzsh/ohmyzsh) config framework
 - Theme: [Flat-Remix-GTK-Dark](https://drasite.com/flat-remix-gtk)
 - Icons: [Tela-black-dark](https://github.com/vinceliuice/Tela-icon-theme)
 - Terminal: [Alacritty](https://github.com/alacritty/alacritty)
