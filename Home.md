@@ -21,18 +21,12 @@
 
 # Installing
 
-On Arch, you can install these packages AND dotfiles very quickly. Assuming this repository was stored at `~/.dotfiles` (the README being at `~/.dotfiles/README.md`), simply run:
+Just run `git clone https://github.com/mrniceguy127/dotfiles.git ~/.dotfiles && ~/.dotfiles/dotfile-utils/fullinst`
 
-```
-sudo pacman -S $(cat ~/.dotfiles/pkgs/com-pkg-list)
-yay -S $(cat ~/.dotfiles/pkgs/aur-pkg-list)
-~/.dotfiles/dotfile-utils/restdots
-~/.dotfiles/dotfile-utils/extsetup
-```
+Any previous dotfiles that will be overwritten will be backed up into `~/.dotfiles/restbak/`, so make sure to move that directory since running this command again will **overwrite** that backup.
 
-Obviously the second line depends on your AUR helper if you use one. Your previous dotfiles will be backed up into `~/.dotfiles/restbak/`, so make sure to move that directory since running this command again will **overwrite** that backup.
+## Important Notes:
 
-Important Notes:
-
+- The `fullinst` script assumes you are an on an Arch-based distro with `yay` installed. It also assumes this repo is stored at `~/.dotfiles`.
 - The theme and icon theme are **_NOT_** included in the package lists.
 - .vimrc does not assume any plugins or plugin managers are installed. Edit/create ~/.scripts/env/env.vimplugs to configure plugins.
