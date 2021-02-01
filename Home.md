@@ -9,7 +9,7 @@
 - Terminal Font: [Hack (Nerd Fonts)](https://aur.archlinux.org/packages/nerd-fonts-hack/)
 - Terminal/Polybar color theme: Automatically set using [pywal](https://github.com/dylanaraps/pywal). Theme changes automatically with wallpaper when using my wallpaper scripts (which should always be used).
 - Bar: [Polybar](https://github.com/polybar/polybar) (custom theme).
-- Compositor: [picom-ibhagwan](https://github.com/ibhagwan/picom)
+- Compositor: [picom](https://github.com/yshui/picom)
 - File Manager: [Nautilus](https://github.com/GNOME/nautilus) AND [ranger](https://github.com/ranger/ranger)
 - Editor: [Neovim](https://neovim.io/)
 - App Launcher: [Rofi](https://github.com/davatorium/rofi) (edited theme using [onedark](https://github.com/davatorium/rofi-themes/blob/master/User%20Themes/onedark.rasi) as a base).
