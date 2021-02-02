@@ -17,7 +17,7 @@
 ## Additional Software
 
 - Lockscreen: [betterlockscreen](https://github.com/pavanjadhaw/betterlockscreen)
-- [deadd-notification-center](https://github.com/phuhl/linux_notification_center)
+- Notification Center: [deadd-notification-center](https://github.com/phuhl/linux_notification_center)
 
 # Installing
 
