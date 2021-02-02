@@ -29,5 +29,5 @@ Any previous dotfiles that will be overwritten will be backed up into `~/.dotfil
 
 ## Important Notes:
 
-- The theme and icon theme are **_NOT_** included in the package lists.
+- The GTK theme and icon theme are **_NOT_** included in the package lists.
 - .vimrc does not assume any plugins or plugin managers are installed. Edit/create ~/.scripts/env/env.vimplugs to configure plugins.
