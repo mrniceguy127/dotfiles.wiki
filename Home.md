@@ -29,6 +29,5 @@ Any previous dotfiles that will be overwritten will be backed up into `~/.dotfil
 
 ## Important Notes:
 
-- The `fullinst` script assumes you're an on an Arch-based distro. It also assumes this repo is stored at `~/.dotfiles`.
 - The theme and icon theme are **_NOT_** included in the package lists.
 - .vimrc does not assume any plugins or plugin managers are installed. Edit/create ~/.scripts/env/env.vimplugs to configure plugins.
